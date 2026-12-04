@@ -1,0 +1,54 @@
+TAREAS PENDIENTES DE AÑADIR
+
+-----
+
+hacer autoescala de la escena
+
+(ajustamo al ancho)
+una imagen de 100 de ancho, debe ser el ancho de la pantalla.
+
+estimamos que, 100 de ancho=1m
+(porque la pantalla tiene 1m de ancho)
+tomar esta referencia para la escena (y profundidades)
+
+mantener config. escena Scala, para si la pantalla no mide 1m ancho.
+
+-----
+
+importar objetos DAE
+
+--
+
+SkyBox
+
+--
+
+** done **
+crear capas 2D overlay
+
+--
+
+** done **
+suavizado de camara
+(solo movimiento... sin snap)
+
+--
+
+** done **
+ajustar planos clip de camara
+min: 10 (eq a 10cm desde la persona a pantalla)
+max: 100.000 (eq. 1000m = 1km) (desde persona.. puede que de un par de metros menos)
+
+-----
+
+Valores config. iniciales.
+User
+scaleX=scaleY=scaleZ = 0.2 (para movimiento menos exagerado)
+OffsetZ=-2000 (para FOV mas reducido desde el inicio)
+
+-----
+
+** done **
+PosInicial (para cuando no se está detectando persona)
+
+-----
