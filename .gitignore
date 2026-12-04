@@ -1,0 +1,43 @@
+# ---------------------------------------------------------------------------
+# Adobe AIR / Flash / ActionScript 3 build artifacts
+# ---------------------------------------------------------------------------
+
+# Packaged AIR applications (compiled/distributable builds duplicated per variant)
+*.app/
+
+# Adobe AIR / Flash temporary packaging folders and marker files
+*.tmp/
+*.tmp
+
+# Runtime logs and statistics database generated when the app runs
+*.log
+*.accdb
+dev/log/
+
+# Build / backup archives (packaged-app backups and duplicate SDK zips)
+*.rar
+*.zip
+
+# ---------------------------------------------------------------------------
+# Test / demo builds (packaged DKNY demo, its backup archive and brand assets)
+# ---------------------------------------------------------------------------
+test/
+
+# ---------------------------------------------------------------------------
+# Privacy: recorded depth/RGB camera capture (may contain real people)
+# ---------------------------------------------------------------------------
+ref/camrec/camrec.pan
+
+# ---------------------------------------------------------------------------
+# OS / IDE local cruft
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+.vscode/
+.idea/
+*.as3proj.local
+*.suo
+*.user
